@@ -55,7 +55,12 @@ The GitHub workflow runs the editor and preview checks in Chromium and WebKit. N
 
 ## Your notes
 
-The native app stores its workspace locally at `~/Library/Application Support/Tandemry/Sprig/workspace.json`. Export backups regularly from Library. JSON import adds copies without replacing existing notes. Cloud sync and collaboration are not implemented.
+The native app stores its workspace locally at `~/Library/Application Support/Tandemry/Sprig/workspace.json`.
+
+- **Back up:** Open **Library** and choose **Export workspace backup**. Save the JSON somewhere other than the workspace folder.
+- **Restore or move to another Mac:** In Sprig, open **Library**, choose **Import backup**, and select the exported JSON file. Import adds copies rather than replacing existing notes, so importing the same file again can create duplicates.
+
+Backups are manual snapshots. Cloud sync and collaboration are not implemented.
 
 The repository includes sample Psychology content for the initial board. It does not include a user's saved workspace.
 
