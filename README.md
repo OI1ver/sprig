@@ -1,6 +1,6 @@
 # Sprig
 
-Sticky-note study boards by Tandemry, built for macOS with SwiftUI, AppKit and Liquid Glass.
+Sticky-note study boards for macOS, built with SwiftUI, AppKit and Liquid Glass.
 
 [Download the latest release](https://github.com/OI1ver/sprig/releases/latest)
 
