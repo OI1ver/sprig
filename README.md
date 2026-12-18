@@ -1,4 +1,6 @@
 # Sprig
+By [oliver’s stuff](https://0liver.uk/).
+
 
 Sticky-note study boards for macOS, built with SwiftUI, AppKit and Liquid Glass.
 

@@ -14,7 +14,7 @@
     "native:renderer": "node native/scripts/build-markdown.mjs",
     "native:build": "npm run native:renderer && zsh native/scripts/build.sh",
     "native:package": "npm run native:renderer && zsh native/scripts/build.sh --package",
-    "native:test": "swift test --package-path native --build-system native --scratch-path /tmp/tandemry-sprig-swift-tests"
+    "native:test": "swift test --package-path native --build-system native --scratch-path /tmp/olivers-stuff-sprig-swift-tests"
   },
   "dependencies": {
     "@codemirror/commands": "^6.11.1",

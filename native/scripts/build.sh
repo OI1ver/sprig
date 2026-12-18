@@ -3,7 +3,7 @@ set -eu
 sprig_root="$(cd "$(dirname "$0")/../.." && pwd)"
 sprig_version="${SPRIG_VERSION:-0.3.12}"
 sprig_arch="${SPRIG_ARCH:-$(uname -m)}"
-sprig_derived="${TMPDIR:-/tmp}/tandemry-sprig-native-derived"
+sprig_derived="${TMPDIR:-/tmp}/olivers-stuff-sprig-native-derived"
 cd "$sprig_root"
 xcodebuild -project native/Sprig.xcodeproj -scheme Sprig -configuration Release -destination "platform=macOS,arch=$sprig_arch" -derivedDataPath "$sprig_derived" ARCHS="$sprig_arch" ONLY_ACTIVE_ARCH=YES CODE_SIGNING_ALLOWED=NO build
 if [[ "${1:-}" == "--package" ]]; then
